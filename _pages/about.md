@@ -15,8 +15,8 @@ redirect_from:
 The **S**calable **H**uman-Robot **I**ntelligence for **N**ext-Gen Construction (**SHIN**) Lab at Texas A&M University conducts multidisciplinary research of advancing automation and intelligence technologies, and human-centered approaches to address challenges in construction and infrastructure systems. Our current research interests include:  
 
 * Human-Robot Interaction
+* Embodied Artificial Intelligence
 * Construction Automation and Robotics
-* Artificial Intelligence in Construction
 * Energy Infrastructure Innovation
 
 ---
