@@ -10,6 +10,20 @@ redirect_from:
 
 {% include base_path %}
 
+## Instructor for CVEN 349 Civil Engineering Project Management
+
+Zachry Department of Civil and Environmental Engineering, *Texas A&M University*, Fall 2026
+
+<div style="display: flex; justify-content: space-between; align-items: center;">
+  <div style="flex: 1; margin-right: 10px;">
+    <img src="../images/349-1.jpg" alt="Image 1 description" width="450">
+  </div>
+  <div style="flex: 1; margin-left: 10px;">
+    <img src="../images/349-2.jpg" alt="Image 2 description" width="450">
+  </div>
+</div>
+---
+
 ## Instructor for CVEN 689 Artificial Intelligence in Construction
 
 Zachry Department of Civil and Environmental Engineering, *Texas A&M University*, Spring 2026
