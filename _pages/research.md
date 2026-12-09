@@ -20,7 +20,7 @@ redirect_from:
   <p>
     <li>Investigate the effects of different HVAC systems and their installation methods in the hotel modular construction</li>
     <li>Utilize deep learning models to predict the embodied carbon of government buildings</li>
-    <li>Explore robotic technologies for installing the insulation panels and building energy facilities automatically</li>
+    <li>Explore robotic technologies for installing the insulation panels and constructing energy facilities automatically</li>
   </p>
   </div>
 </div>
